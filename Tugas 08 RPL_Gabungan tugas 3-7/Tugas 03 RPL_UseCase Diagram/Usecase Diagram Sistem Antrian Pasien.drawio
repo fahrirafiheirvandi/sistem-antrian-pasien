@@ -1,6 +1,6 @@
-<mxfile host="Electron">
+<mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="RzWcdv2gEz-ntPdf21H1">
-    <mxGraphModel dx="1746" dy="1075" grid="0" gridSize="17" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#FFFFFF,#FFFFFF)" math="0" shadow="0">
+    <mxGraphModel dx="2455" dy="1238" grid="0" gridSize="17" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#FFFFFF,#FFFFFF)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -32,10 +32,10 @@
         <mxCell id="21rqmfTgHyVYzvLjJvO1-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="Lihat Dashboard" vertex="1">
           <mxGeometry height="50" width="120" x="245" y="333" as="geometry" />
         </mxCell>
-        <mxCell id="21rqmfTgHyVYzvLjJvO1-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="Daftarkan Pasein" vertex="1">
+        <mxCell id="21rqmfTgHyVYzvLjJvO1-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="Daftarkan Pasien" vertex="1">
           <mxGeometry height="59" width="120" x="245" y="402" as="geometry" />
         </mxCell>
-        <mxCell id="21rqmfTgHyVYzvLjJvO1-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="Liat Daftar Antrian" vertex="1">
+        <mxCell id="21rqmfTgHyVYzvLjJvO1-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="Lihat Daftar Antrian" vertex="1">
           <mxGeometry height="50" width="120" x="245" y="481" as="geometry" />
         </mxCell>
         <mxCell id="21rqmfTgHyVYzvLjJvO1-4" edge="1" parent="1" source="YlTawSBfp1rU65K884NB-2" style="endArrow=none;html=1;rounded=0;strokeColor=light-dark(#000000,#000000);entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="YlTawSBfp1rU65K884NB-7" value="">
@@ -73,7 +73,7 @@
             <mxPoint x="262" y="616" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="21rqmfTgHyVYzvLjJvO1-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="Panggilan Pasien" vertex="1">
+        <mxCell id="21rqmfTgHyVYzvLjJvO1-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="Panggil Pasien" vertex="1">
           <mxGeometry height="50" width="120" x="245" y="554" as="geometry" />
         </mxCell>
         <mxCell id="21rqmfTgHyVYzvLjJvO1-10" edge="1" parent="1" source="YlTawSBfp1rU65K884NB-2" style="endArrow=none;html=1;rounded=0;strokeColor=light-dark(#000000,#000000);entryX=0;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="21rqmfTgHyVYzvLjJvO1-9" value="">
@@ -86,7 +86,7 @@
         <mxCell id="21rqmfTgHyVYzvLjJvO1-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="Tanda Selesai" vertex="1">
           <mxGeometry height="59" width="120" x="245" y="628" as="geometry" />
         </mxCell>
-        <mxCell id="21rqmfTgHyVYzvLjJvO1-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="Edit &amp;amp; HapusData Pasien" vertex="1">
+        <mxCell id="21rqmfTgHyVYzvLjJvO1-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="Edit &amp;amp; Hapus Data Pasien" vertex="1">
           <mxGeometry height="55" width="120" x="245" y="711" as="geometry" />
         </mxCell>
         <mxCell id="21rqmfTgHyVYzvLjJvO1-13" edge="1" parent="1" source="YlTawSBfp1rU65K884NB-2" style="endArrow=none;html=1;rounded=0;strokeColor=light-dark(#000000,#000000);exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="21rqmfTgHyVYzvLjJvO1-12" value="">
@@ -164,14 +164,11 @@
         <mxCell id="21rqmfTgHyVYzvLjJvO1-28" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);fontSize=16;" value="Pasien" vertex="1">
           <mxGeometry height="118" width="59" x="36.5" y="879" as="geometry" />
         </mxCell>
-        <mxCell id="21rqmfTgHyVYzvLjJvO1-29" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="Pindah QR code" vertex="1">
+        <mxCell id="21rqmfTgHyVYzvLjJvO1-29" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="Pindai QR code" vertex="1">
           <mxGeometry height="55" width="120" x="205" y="854" as="geometry" />
         </mxCell>
-        <mxCell id="21rqmfTgHyVYzvLjJvO1-30" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="Input No. TIket" vertex="1">
+        <mxCell id="21rqmfTgHyVYzvLjJvO1-30" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="Input No. Tiket" vertex="1">
           <mxGeometry height="55" width="120" x="205" y="969" as="geometry" />
-        </mxCell>
-        <mxCell id="21rqmfTgHyVYzvLjJvO1-40" edge="1" parent="1" source="21rqmfTgHyVYzvLjJvO1-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="21rqmfTgHyVYzvLjJvO1-35" value="">
-          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="21rqmfTgHyVYzvLjJvO1-31" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="Cek Antrian" vertex="1">
           <mxGeometry height="55" width="120" x="439" y="914" as="geometry" />
@@ -236,9 +233,6 @@
         <mxCell id="21rqmfTgHyVYzvLjJvO1-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);rotation=15;" value="&amp;lt;&amp;lt; extend &amp;gt;&amp;gt;" vertex="1">
           <mxGeometry height="30" width="86" x="342" y="872" as="geometry" />
         </mxCell>
-        <mxCell id="21rqmfTgHyVYzvLjJvO1-47" edge="1" parent="1" source="21rqmfTgHyVYzvLjJvO1-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="21rqmfTgHyVYzvLjJvO1-31" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="21rqmfTgHyVYzvLjJvO1-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);rotation=-10;" value="&amp;lt;&amp;lt; extend &amp;gt;&amp;gt;" vertex="1">
           <mxGeometry height="30" width="86" x="353" y="981.5" as="geometry" />
         </mxCell>
@@ -250,6 +244,12 @@
         </mxCell>
         <mxCell id="21rqmfTgHyVYzvLjJvO1-50" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);rotation=15;" value="&amp;lt;&amp;lt; include &amp;gt;&amp;gt;" vertex="1">
           <mxGeometry height="34" width="86" x="556" y="947.5" as="geometry" />
+        </mxCell>
+        <mxCell id="voJqMEihbF_U4ra0uy6f-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosizeText=1;fontSize=47;fontStyle=1" value="Catatan" vertex="1">
+          <mxGeometry height="65" width="211" x="882" y="70.5" as="geometry" />
+        </mxCell>
+        <mxCell id="voJqMEihbF_U4ra0uy6f-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;autosizeText=1;fontSize=28;fontStyle=1" value="&lt;ol dir=&quot;ltr&quot;&gt;&lt;li&gt;&lt;strong&gt;Admin&lt;/strong&gt; adalah petugas klinik yang mengelola pendaftaran dan antrian pasien. Semua use case Admin selain &lt;em&gt;Login&lt;/em&gt; hanya dapat diakses setelah Admin berhasil login.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Pasien&lt;/strong&gt; adalah pengunjung klinik yang memantau antriannya tanpa perlu login.&lt;/li&gt;&lt;br&gt;&lt;li&gt;Relasi &lt;strong&gt;«include»&lt;/strong&gt; berarti use case tersebut selalu dijalankan sebagai bagian dari use case utamanya. Contoh: &lt;em&gt;Daftarkan Pasien&lt;/em&gt; selalu membuat nomor tiket dan menampilkan QR Code.&lt;/li&gt;&lt;br&gt;&lt;li&gt;Relasi &lt;strong&gt;«extend»&lt;/strong&gt; berarti use case tambahan yang bersifat opsional. Contoh: &lt;em&gt;Cari Pasien&lt;/em&gt; hanya dijalankan jika Admin ingin mencari pasien di daftar antrian.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;em&gt;Cek Antrian&lt;/em&gt; dapat dilakukan Pasien dengan memindai QR Code atau memasukkan nomor tiket, dan tampilannya diperbarui otomatis.&amp;nbsp;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="789.5" width="740" x="889" y="161.25" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

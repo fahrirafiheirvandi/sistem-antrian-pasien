@@ -1,22 +1,22 @@
-<mxfile host="Electron">
+<mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="zE6d4vubZ704269682Wd">
-    <mxGraphModel dx="1776" dy="1093" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#FFFFFF,#FFFFFF)" math="0" shadow="0">
+    <mxGraphModel dx="1853" dy="934" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#FFFFFF,#FFFFFF)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="wirFby3gQ-8P6JSsEudp-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=light-dark(#000000,#000000);movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="" vertex="1">
           <mxGeometry height="510" width="740" x="55" y="398" as="geometry" />
         </mxCell>
-        <mxCell id="wirFby3gQ-8P6JSsEudp-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;strokeColor=light-dark(#000000,#050505);" value="" vertex="1">
+        <mxCell id="wirFby3gQ-8P6JSsEudp-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#050505);rounded=1;roundedPerimeter=1;" value="" vertex="1">
           <mxGeometry height="60" width="140" x="30" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="wirFby3gQ-8P6JSsEudp-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;strokeColor=light-dark(#000000,#050505);" value="" vertex="1">
+        <mxCell id="wirFby3gQ-8P6JSsEudp-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#050505);rounded=1;roundedPerimeter=1;" value="" vertex="1">
           <mxGeometry height="60" width="140" x="240" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="wirFby3gQ-8P6JSsEudp-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;strokeColor=light-dark(#000000,#000000);" value="" vertex="1">
+        <mxCell id="wirFby3gQ-8P6JSsEudp-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#000000);rounded=1;roundedPerimeter=1;" value="" vertex="1">
           <mxGeometry height="60" width="140" x="470" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="wirFby3gQ-8P6JSsEudp-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;strokeColor=light-dark(#000000,#050505);" value="" vertex="1">
+        <mxCell id="wirFby3gQ-8P6JSsEudp-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=none;strokeColor=light-dark(#000000,#050505);rounded=1;roundedPerimeter=1;" value="" vertex="1">
           <mxGeometry height="60" width="140" x="680" y="20" as="geometry" />
         </mxCell>
         <mxCell id="wirFby3gQ-8P6JSsEudp-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#000000,#000000);fillColor=none;" value="" vertex="1">

@@ -1,19 +1,19 @@
-<mxfile host="Electron">
+<mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="TPqbrwVNhJKCXtKOBEYe">
-    <mxGraphModel dx="1493" dy="919" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#FFFFFF,#FFFFFF)" math="0" shadow="0">
+    <mxGraphModel dx="1723" dy="868" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#FFFFFF,#FFFFFF)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="hsxaypV4HHD-KtfemSrA-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#47BDFF);strokeColor=light-dark(#000000,#000000);" value="&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Pasien&lt;/span&gt;" vertex="1">
+        <mxCell id="hsxaypV4HHD-KtfemSrA-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=light-dark(#FFFFFF,#47BDFF);strokeColor=light-dark(#000000,#000000);rounded=1;roundedPerimeter=1;" value="&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Pasien&lt;/span&gt;" vertex="1">
           <mxGeometry height="60" width="142" x="38" y="60" as="geometry" />
         </mxCell>
-        <mxCell id="hsxaypV4HHD-KtfemSrA-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#47BDFF);strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="cek-antrian.php" vertex="1">
+        <mxCell id="hsxaypV4HHD-KtfemSrA-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=light-dark(#FFFFFF,#47BDFF);strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);rounded=1;roundedPerimeter=1;" value="cek-antrian.php" vertex="1">
           <mxGeometry height="60" width="170" x="222" y="60" as="geometry" />
         </mxCell>
-        <mxCell id="hsxaypV4HHD-KtfemSrA-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#47BDFF);strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="api/cek_status.php" vertex="1">
+        <mxCell id="hsxaypV4HHD-KtfemSrA-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=light-dark(#FFFFFF,#47BDFF);strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);rounded=1;roundedPerimeter=1;" value="api/cek_status.php" vertex="1">
           <mxGeometry height="60" width="170" x="438" y="60" as="geometry" />
         </mxCell>
-        <mxCell id="hsxaypV4HHD-KtfemSrA-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#47BDFF);strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);" value="Database" vertex="1">
+        <mxCell id="hsxaypV4HHD-KtfemSrA-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=light-dark(#FFFFFF,#47BDFF);strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);rounded=1;roundedPerimeter=1;" value="Database" vertex="1">
           <mxGeometry height="60" width="150" x="662" y="60" as="geometry" />
         </mxCell>
         <mxCell id="VnypCvunTXujl8ivGhI2-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#000000,#000000);fillColor=none;strokeColor=light-dark(#000000,#000000);movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value=" " vertex="1">
