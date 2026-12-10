@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net" agent="Claude">
+  <diagram id="deployment-diagram" name="Deployment Diagram">
+    <mxGraphModel dx="2596" dy="1031" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="d2" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=16;align=center;verticalAlign=top;spacingTop=6;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" value="«device»&lt;br&gt;&lt;b&gt;Laptop / PC Admin&lt;/b&gt;" vertex="1">
+          <mxGeometry height="170" width="260" x="80" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" parent="d2" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=10;align=center;verticalAlign=top;spacingTop=6;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#000000;fontSize=12;" value="«execution environment»&lt;br&gt;&lt;b&gt;Web Browser&lt;/b&gt;" vertex="1">
+          <mxGeometry height="88" width="204" x="34" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=16;align=center;verticalAlign=top;spacingTop=6;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" value="«cloud»&lt;br&gt;&lt;b&gt;CDN (cdnjs)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="170" width="260" x="420" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="d5" parent="d4" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;" value="«artifact»&lt;br&gt;&lt;b&gt;Font Awesome&lt;/b&gt;&lt;br&gt;(ikon antarmuka)" vertex="1">
+          <mxGeometry height="88" width="204" x="34" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="d6" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=16;align=center;verticalAlign=top;spacingTop=6;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" value="«device»&lt;br&gt;&lt;b&gt;Smartphone Pasien&lt;/b&gt;" vertex="1">
+          <mxGeometry height="170" width="260" x="760" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="d7" parent="d6" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=10;align=center;verticalAlign=top;spacingTop=6;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#000000;fontSize=12;" value="«execution environment»&lt;br&gt;&lt;b&gt;Browser + Kamera QR&lt;/b&gt;" vertex="1">
+          <mxGeometry height="88" width="204" x="33" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="d8" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=24;align=center;verticalAlign=top;spacingTop=6;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;" value="«device»&lt;br&gt;&lt;b&gt;Server Lokal (XAMPP)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="440" width="940" x="80" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="d9" parent="d8" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=16;align=center;verticalAlign=top;spacingTop=6;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#000000;fontSize=13;" value="«execution environment»&lt;br&gt;&lt;b&gt;Apache + PHP 8.2&lt;/b&gt;" vertex="1">
+          <mxGeometry height="340" width="500" x="34" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="d10" parent="d9" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;" value="«artifact»&lt;br&gt;&lt;b&gt;Halaman admin&lt;/b&gt;&lt;br&gt;login.php, admin/*.php" vertex="1">
+          <mxGeometry height="70" width="224" x="28" y="73" as="geometry" />
+        </mxCell>
+        <mxCell id="d11" parent="d9" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;" value="«artifact»&lt;br&gt;&lt;b&gt;Proses admin&lt;/b&gt;&lt;br&gt;admin/proses/*.php" vertex="1">
+          <mxGeometry height="70" width="224" x="266" y="73" as="geometry" />
+        </mxCell>
+        <mxCell id="d12" parent="d9" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;" value="«artifact»&lt;br&gt;&lt;b&gt;Halaman pasien&lt;/b&gt;&lt;br&gt;cek-antrian.php" vertex="1">
+          <mxGeometry height="70" width="224" x="28" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="d13" parent="d9" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;" value="«artifact»&lt;br&gt;&lt;b&gt;API status&lt;/b&gt;&lt;br&gt;api/cek_status.php" vertex="1">
+          <mxGeometry height="70" width="224" x="266" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="d14" parent="d9" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;" value="«artifact»&lt;br&gt;&lt;b&gt;Konfigurasi dan aset&lt;/b&gt;&lt;br&gt;config/, includes/, css/" vertex="1">
+          <mxGeometry height="70" width="462" x="28" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="d15" parent="d8" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=16;align=center;verticalAlign=top;spacingTop=6;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#000000;fontSize=13;" value="«execution environment»&lt;br&gt;&lt;b&gt;MySQL / MariaDB&lt;/b&gt;" vertex="1">
+          <mxGeometry height="250" width="270" x="637" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="d16" parent="d15" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;" value="«artifact»&lt;br&gt;&lt;b&gt;db_antrian_pasien&lt;/b&gt;&lt;br&gt;Tabel users&lt;br&gt;Tabel pasien" vertex="1">
+          <mxGeometry height="110" width="234" x="24" y="79" as="geometry" />
+        </mxCell>
+        <mxCell id="d17" edge="1" parent="1" source="d2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontSize=12;fontColor=#000000;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.1383;entryY=0;entryDx=0;entryDy=0;" target="d8" value="«HTTP/HTTPS»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d18" edge="1" parent="1" source="d6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontSize=12;fontColor=#000000;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.8617;entryY=0;entryDx=0;entryDy=0;" target="d8" value="«HTTP/HTTPS»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d19" edge="1" parent="1" source="d2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontSize=12;fontColor=#000000;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="d4" value="«HTTPS»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d20" edge="1" parent="1" source="d6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontSize=12;fontColor=#000000;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="d4" value="«HTTPS»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d21" edge="1" parent="1" source="d9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontSize=12;fontColor=#000000;exitX=1;exitY=0.3529;exitDx=0;exitDy=0;entryX=0;entryY=0.48;entryDx=0;entryDy=0;" target="d15" value="«TCP/IP»&lt;br&gt;port 3306">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d22" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;fontColor=#000000;" value="Deployment Diagram Sistem Antrian Pasien" vertex="1">
+          <mxGeometry height="30" width="500" x="80" y="54" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
